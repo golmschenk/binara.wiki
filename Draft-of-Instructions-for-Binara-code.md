@@ -21,8 +21,11 @@ It will look for data directory which needs the following components:
 - a chains directory with the following output: chain_220052771_sector_6_OMP_1.dat
 
 - a lightcurves/folded_lightcurves directory with the folded lightcurve as input: 220052771_sector_6.txt
+
 - a lightcurves/mcmc_lightcurves directory with the following output:
+
   220052771_sector_6_OMP_1.txt which has time, data, model flux best fit, input uncertainty
+
   220052771_sector_6_gmag_OMP_1.txt which is the output if gmag is turned on
 
 - a magnitudes directory with the following input: 220052771.txt which is the magnitude file which is used if gmag is set
