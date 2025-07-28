@@ -18,9 +18,9 @@ where 220052771 is the TIC number
 
 It will look for data directory which needs the following components:
 
-- a chains directory with the following output: chain_220052771_sector_6_OMP_1.dat
+- a chains directory with the following output: chain_220052771_sector_6_OMP_1.dat which has the lowest likelihood at 100 steps / coldest chain 
 
-- a lightcurves/folded_lightcurves directory with the folded lightcurve as input: 220052771_sector_6.txt
+- a lightcurves/folded_lightcurves directory with the folded lightcurve as input: 220052771_sector_6.txt where the top line states the number of lines and period
 
 - a lightcurves/mcmc_lightcurves directory with the following output:
 
