@@ -5,10 +5,15 @@ To run binara:
 ./build/binara 220052771 6 1 0 0 0
 
 where 220052771 is the TIC number
+
 6 is sector
+
 1 is run_id (1 if secular drift flag is set to false or 2 if secular drift flag is set to true, if period is drifting, set in init_data.py)
+
 0 is gmag (0 if not used)
+
 0 is color flag (0 if not used)
+
 0 is secular drift flag (0 if not used)
 
 It will look for data directory which needs the following components:
