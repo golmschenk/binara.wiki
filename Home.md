@@ -1,1 +1,1 @@
-Welcome to the binara wiki!
+[Basic instructions](https://github.com/golmschenk/binara/wiki/Draft-of-Instructions-for-Binara-code)
