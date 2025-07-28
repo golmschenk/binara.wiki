@@ -24,7 +24,7 @@ It will look for data directory which needs the following components:
 
 - a lightcurves/mcmc_lightcurves directory with the following output:
 
-  220052771_sector_6_OMP_1.txt which has time, data, model flux best fit, input uncertainty and
+  220052771_sector_6_OMP_1.txt which has time, data, model flux best fit, input uncertainty 
 
   220052771_sector_6_gmag_OMP_1.txt which is the output if gmag is turned on
 
